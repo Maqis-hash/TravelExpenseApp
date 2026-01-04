@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">差旅报销记账</string>
+    
+    <!-- 底部导航 -->
+    <string name="nav_today">今日记账</string>
+    <string name="nav_calendar">日历视图</string>
+    <string name="nav_documents">发票照片</string>
+    <string name="nav_export">导出</string>
+    <string name="nav_settings">设置</string>
+    
+    <!-- 今日记账页面 -->
+    <string name="today_title">今日记账</string>
+    <string name="today_add_record">添加记录</string>
+    <string name="today_no_records">今日暂无记录</string>
+    <string name="today_total">今日合计：¥%.2f</string>
+    
+    <!-- 表单字段 -->
+    <string name="form_date">日期</string>
+    <string name="form_type">类型</string>
+    <string name="form_amount">金额</string>
+    <string name="form_start_location">出发地</string>
+    <string name="form_end_location">目的地</string>
+    <string name="form_transport">交通工具</string>
+    <string name="form_accommodation_days">住宿天数</string>
+    <string name="form_accommodation_fee">住宿费</string>
+    <string name="form_entertainment_fee">招待费</string>
+    <string name="form_other_fee">其他费用</string>
+    <string name="form_remark">备注</string>
+    <string name="form_invoice">发票文件</string>
+    <string name="form_mileage">里程照片</string>
+    <string name="form_screenshot">其他截图</string>
+    
+    <!-- 报销类型 -->
+    <string name="type_train">火车/高铁</string>
+    <string name="type_taxi">打车</string>
+    <string name="type_accommodation">住宿</string>
+    <string name="type_allowance">差旅补助</string>
+    <string name="type_entertainment">招待</string>
+    <string name="type_other">其他</string>
+    <string name="type_self_drive">自驾</string>
+    
+    <!-- 操作按钮 -->
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_edit">编辑</string>
+    <string name="btn_delete">删除</string>
+    <string name="btn_camera">拍照</string>
+    <string name="btn_gallery">选择文件</string>
+    <string name="btn_recognize">智能识别</string>
+    <string name="btn_export">导出</string>
+    <string name="btn_select_all">全选</string>
+    <string name="btn_deselect_all">取消全选</string>
+    
+    <!-- MLKit 识别 -->
+    <string name="recognize_success">识别成功</string>
+    <string name="recognize_failed">识别失败，请手动输入</string>
+    <string name="recognize_no_text">未识别到文字信息</string>
+    
+    <!-- 日历页面 -->
+    <string name="calendar_title">日历视图</string>
+    <string name="calendar_has_record">有记录</string>
+    <string name="calendar_no_record">无记录</string>
+    <string name="calendar_records_count">%d 条记录</string>
+    
+    <!-- 文档页面 -->
+    <string name="documents_title">发票照片</string>
+    <string name="documents_group_date">%s (%s)</string>
+    <string name="documents_export_selected">导出选中</string>
+    <string name="documents_export_success">导出成功</string>
+    <string name="documents_export_failed">导出失败</string>
+    
+    <!-- 导出页面 -->
+    <string name="export_title">导出</string>
+    <string name="export_select_month">选择月份</string>
+    <string name="export_generate_excel">生成 Excel</string>
+    <string name="export_generate_zip">打包发票文件</string>
+    <string name="export_progress">正在导出…</string>
+    <string name="export_success">导出完成</string>
+    <string name="export_failed">导出失败</string>
+    <string name="export_share">分享</string>
+    <string name="export_open_folder">打开文件夹</string>
+    
+    <!-- 设置页面 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_backup">云端备份</string>
+    <string name="settings_google_drive">Google Drive</string>
+    <string name="settings_google_drive_login">登录</string>
+    <string name="settings_google_drive_logout">登出</string>
+    <string name="settings_google_drive_sync_now">立即同步</string>
+    <string name="settings_google_drive_last_sync">上次同步：%s</string>
+    <string name="settings_google_drive_never_sync">从未同步</string>
+    
+    <string name="settings_notification">通知设置</string>
+    <string name="settings_daily_reminder">每日提醒</string>
+    <string name="settings_daily_reminder_time">提醒时间</string>
+    <string name="settings_daily_reminder_desc">每天 %s 提醒填写报销</string>
+    
+    <string name="settings_compression">文件压缩</string>
+    <string name="settings_image_compression">图片压缩</string>
+    <string name="settings_image_compression_desc">拍照后自动压缩图片 ≤ 1MB</string>
+    <string name="settings_pdf_compression">PDF 压缩</string>
+    <string name="settings_pdf_compression_desc">压缩 PDF ≤ 2MB (150 DPI)</string>
+    
+    <string name="settings_share">分享设置</string>
+    <string name="settings_wechat_share">微信分享</string>
+    <string name="settings_wechat_share_desc">导出完成后自动弹出微信分享</string>
+    
+    <string name="settings_about">关于</string>
+    <string name="settings_version">版本 %s</string>
+    
+    <!-- 错误提示 -->
+    <string name="error_permission_denied">权限被拒绝</string>
+    <string name="error_permission_required">需要授予权限才能使用此功能</string>
+    <string name="error_file_not_found">文件不存在</string>
+    <string name="error_invalid_amount">请输入有效金额</string>
+    <string name="error_invalid_date">请选择有效日期</string>
+    <string name="error_save_failed">保存失败</string>
+    <string name="error_delete_failed">删除失败</string>
+    <string name="error_load_failed">加载失败</string>
+    <string name="error_network">网络连接失败</string>
+    <string name="error_drive_auth">Google Drive 授权失败</string>
+    <string name="error_drive_upload">上传失败</string>
+    
+    <!-- 确认对话框 -->
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_delete_title">确认删除</string>
+    <string name="dialog_delete_message">确定要删除这条记录吗？</string>
+    <string name="dialog_delete_files_message">同时删除关联的文件？</string>
+    
+    <!-- 文件类型 -->
+    <string name="file_type_invoice">发票</string>
+    <string name="file_type_mileage">里程</string>
+    <string name="file_type_screenshot">截图</string>
+    <string name="file_type_pdf">PDF</string>
+    
+    <!-- 月份选择 -->
+    <string name="month_january">1月</string>
+    <string name="month_february">2月</string>
+    <string name="month_march">3月</string>
+    <string name="month_april">4月</string>
+    <string name="month_may">5月</string>
+    <string name="month_june">6月</string>
+    <string name="month_july">7月</string>
+    <string name="month_august">8月</string>
+    <string name="month_september">9月</string>
+    <string name="month_october">10月</string>
+    <string name="month_november">11月</string>
+    <string name="month_december">12月</string>
+    
+    <!-- 其他 -->
+    <string name="loading">加载中…</string>
+    <string name="empty">暂无数据</string>
+    <string name="retry">重试</string>
+    <string name="select">选择</string>
+    <string name="selected">已选择</string>
+    <string name="all">全部</string>
+    <string name="total">合计</string>
+    <string name="yuan">元</string>
+    <string name="days">天</string>
+    <string name="files">文件</string>
+    
+</resources>

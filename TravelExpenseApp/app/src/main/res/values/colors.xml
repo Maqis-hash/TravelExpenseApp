@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="secondary">#FF5722</color>
+    <color name="accent">#FF4081</color>
+    
+    <!-- 背景色 -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_inverse">#FFFFFF</color>
+    
+    <!-- 状态颜色 -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- 功能颜色 -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#CCCCCC</color>
+    <color name="selected">#E3F2FD</color>
+    <color name="highlight">#FFF3E0</color>
+    
+    <!-- 日历专用 -->
+    <color name="calendar_today">#1976D2</color>
+    <color name="calendar_has_record">#4CAF50</color>
+    <color name="calendar_weekend">#FF5722</color>
+    <color name="calendar_other_month">#BDBDBD</color>
+    
+    <!-- 金额颜色 -->
+    <color name="amount_income">#4CAF50</color>
+    <color name="amount_expense">#F44336</color>
+    
+    <!-- PDF 标识 -->
+    <color name="pdf_icon">#F44336</color>
+    
+    <!-- 透明 -->
+    <color name="transparent">#00000000</color>
+    
+</resources>

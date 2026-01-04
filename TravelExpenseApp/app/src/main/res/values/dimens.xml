@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础间距 -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    
+    <!-- 组件高度 -->
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="bottom_nav_height">80dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="text_field_height">56dp</dimen>
+    <dimen name="card_height">72dp</dimen>
+    
+    <!-- 字体大小 -->
+    <dimen name="text_xs">12sp</dimen>
+    <dimen name="text_sm">14sp</dimen>
+    <dimen name="text_md">16sp</dimen>
+    <dimen name="text_lg">18sp</dimen>
+    <dimen name="text_xl">22sp</dimen>
+    <dimen name="text_xxl">28sp</dimen>
+    
+    <!-- 圆角半径 -->
+    <dimen name="radius_sm">4dp</dimen>
+    <dimen name="radius_md">8dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    
+    <!-- 日历专用 -->
+    <dimen name="calendar_day_size">48dp</dimen>
+    <dimen name="calendar_dot_size">6dp</dimen>
+    
+    <!-- 图片尺寸 -->
+    <dimen name="image_thumb_size">64dp</dimen>
+    <dimen name="image_preview_size">120dp</dimen>
+    <dimen name="image_detail_size">200dp</dimen>
+    
+    <!-- 分割线 -->
+    <dimen name="divider_height">1dp</dimen>
+    
+    <!-- 阴影 -->
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+    
+</resources>
